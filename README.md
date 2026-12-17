@@ -12,7 +12,7 @@ I adapted a Python producer–consumer simulation to process events from an indu
 
 I validated the template and tested both paths in an AWS account. CloudWatch logged the successful event, and the invalid message went to an SQS dead-letter queue after five validation failures.
 
-[Repository](https://github.com/guimotta11/linha-de-producao-industrial) · [Lab guide](https://github.com/guimotta11/linha-de-producao-industrial/tree/main/aws-lab) · [Test results](https://github.com/guimotta11/linha-de-producao-industrial#resultados-dos-testes-na-aws) · [PR #1](https://github.com/guimotta11/linha-de-producao-industrial/pull/1)
+[Repository README](https://github.com/guimotta11/linha-de-producao-industrial/blob/main/README.md) · [Lab guide](https://github.com/guimotta11/linha-de-producao-industrial/blob/main/aws-lab/README.md) · [Test results](https://github.com/guimotta11/linha-de-producao-industrial/blob/main/README.md#aws-test-results) · [PR #1](https://github.com/guimotta11/linha-de-producao-industrial/pull/1)
 
 ## Other projects
 

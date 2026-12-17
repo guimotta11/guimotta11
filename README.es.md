@@ -4,7 +4,7 @@
 
 Estudio computación en la nube con énfasis en AWS. El curso AWS Cloud Practitioner Essentials forma parte de mi formación.
 
-[Visita mi portafolio](https://guimotta11.github.io/)
+[Visita mi portafolio](https://guimotta11.github.io/es/)
 
 ## Proyecto destacado · Línea de producción en AWS
 
@@ -12,7 +12,7 @@ Adapté una simulación de productores y consumidores en Python para procesar ev
 
 Validé la plantilla y probé ambos casos en una cuenta de AWS. CloudWatch registró el procesamiento de la pieza válida y el mensaje inválido llegó a la cola de mensajes fallidos de SQS después de cinco errores de validación.
 
-[Repositorio](https://github.com/guimotta11/linha-de-producao-industrial) · [Guía del laboratorio](https://github.com/guimotta11/linha-de-producao-industrial/tree/main/aws-lab) · [Resultados de las pruebas](https://github.com/guimotta11/linha-de-producao-industrial#resultados-dos-testes-na-aws) · [PR #1](https://github.com/guimotta11/linha-de-producao-industrial/pull/1)
+[README del repositorio](https://github.com/guimotta11/linha-de-producao-industrial/blob/main/README.es.md) · [Guía del laboratorio](https://github.com/guimotta11/linha-de-producao-industrial/blob/main/aws-lab/README.es.md) · [Resultados de las pruebas](https://github.com/guimotta11/linha-de-producao-industrial/blob/main/README.es.md#resultados-de-las-pruebas-en-aws) · [PR #1](https://github.com/guimotta11/linha-de-producao-industrial/pull/1)
 
 ## Otros proyectos
 
