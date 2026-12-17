@@ -2,6 +2,8 @@
 
 Estou me especializando em computação em nuvem com foco na AWS. O curso AWS Cloud Practitioner Essentials faz parte da minha formação.
 
+[Acesse meu portfólio](https://guimotta11.github.io/)
+
 ## Projeto em destaque · Linha de produção na AWS
 
 Adaptei uma simulação de produtores e consumidores em Python para processar eventos de peças na AWS. O Amazon SQS recebe as mensagens, uma função AWS Lambda valida cada evento e o Amazon CloudWatch registra o resultado. A infraestrutura é definida com AWS SAM.
