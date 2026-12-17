@@ -1,18 +1,20 @@
-# Olá, eu sou o Guilherme Motta
+**English** · [Português](https://github.com/guimotta11/guimotta11/blob/main/README.pt-BR.md) · [Español](https://github.com/guimotta11/guimotta11/blob/main/README.es.md)
 
-Estou me especializando em computação em nuvem com foco na AWS. O curso AWS Cloud Practitioner Essentials faz parte da minha formação.
+# Hi, I'm Guilherme Motta
 
-[Acesse meu portfólio](https://guimotta11.github.io/)
+I'm studying cloud computing with a focus on AWS. The AWS Cloud Practitioner Essentials course is part of my learning path.
 
-## Projeto em destaque · Linha de produção na AWS
+[Visit my portfolio](https://guimotta11.github.io/)
 
-Adaptei uma simulação de produtores e consumidores em Python para processar eventos de peças na AWS. O Amazon SQS recebe as mensagens, uma função AWS Lambda valida cada evento e o Amazon CloudWatch registra o resultado. A infraestrutura é definida com AWS SAM.
+## Featured project · Production line on AWS
 
-Validei o template e testei os dois caminhos em uma conta AWS. A peça válida foi registrada no CloudWatch, e a mensagem inválida chegou à fila de falhas após cinco tentativas.
+I adapted a Python producer–consumer simulation to process events from an industrial production line. Amazon SQS queues the events, an AWS Lambda function validates them, and Amazon CloudWatch records the results. The infrastructure is defined with AWS SAM.
 
-[Repositório](https://github.com/guimotta11/linha-de-producao-industrial) · [Guia do laboratório](https://github.com/guimotta11/linha-de-producao-industrial/tree/main/aws-lab) · [Resultados do teste](https://github.com/guimotta11/linha-de-producao-industrial/pull/1)
+I validated the template and tested both paths in an AWS account. CloudWatch logged the successful event, and the invalid message went to an SQS dead-letter queue after five validation failures.
 
-## Outros projetos
+[Repository](https://github.com/guimotta11/linha-de-producao-industrial) · [Lab guide](https://github.com/guimotta11/linha-de-producao-industrial/tree/main/aws-lab) · [Test results](https://github.com/guimotta11/linha-de-producao-industrial#resultados-dos-testes-na-aws) · [PR #1](https://github.com/guimotta11/linha-de-producao-industrial/pull/1)
 
-- [Carga progressiva](https://github.com/guimotta11/carga-progressiva) — scripts k6 para estudar como uma API se comporta sob carga.
-- [Shopping Cart Simulator](https://github.com/guimotta11/Shopping-Cart-Simulator) — interface de carrinho de compras em HTML e CSS.
+## Other projects
+
+- [Progressive Load Testing](https://github.com/guimotta11/carga-progressiva) — k6 scripts for studying how an API behaves under load.
+- [Shopping Cart Simulator](https://github.com/guimotta11/Shopping-Cart-Simulator) — a shopping cart interface built with HTML and CSS.
