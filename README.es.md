@@ -14,7 +14,14 @@ Validé la plantilla y probé ambos casos en una cuenta de AWS. CloudWatch regis
 
 [README del repositorio](https://github.com/guimotta11/linha-de-producao-industrial/blob/main/README.es.md) · [Guía del laboratorio](https://github.com/guimotta11/linha-de-producao-industrial/blob/main/aws-lab/README.es.md) · [Resultados de las pruebas](https://github.com/guimotta11/linha-de-producao-industrial/blob/main/README.es.md#resultados-de-las-pruebas-en-aws) · [PR #1](https://github.com/guimotta11/linha-de-producao-industrial/pull/1)
 
-## Otros proyectos
+## Proyecto destacado · Pruebas de carga progresiva en AWS
 
-- [Pruebas de carga progresiva](https://github.com/guimotta11/carga-progressiva) — scripts de k6 para estudiar cómo se comporta una API bajo carga.
+Creé una API HTTP protegida por IAM con Amazon API Gateway y AWS Lambda, y usé Grafana k6 para simular el aumento del tráfico. CloudWatch proporcionó métricas y registros de los servicios.
+
+La prueba en AWS completó 257 iteraciones de carga y una solicitud preliminar, sin fallos HTTP ni iteraciones descartadas. La latencia p95 del cliente fue de 267,17 ms y CloudWatch confirmó la coincidencia de los 258 identificadores de solicitud de API Gateway y Lambda.
+
+[README del repositorio](https://github.com/guimotta11/carga-progressiva/blob/main/README.es.md) · [Guía del laboratorio](https://github.com/guimotta11/carga-progressiva/blob/main/aws-lab/README.es.md) · [Resultados de las pruebas](https://github.com/guimotta11/carga-progressiva/blob/main/README.es.md#resultados-de-las-pruebas-en-aws) · [PR #1](https://github.com/guimotta11/carga-progressiva/pull/1)
+
+## Otro proyecto
+
 - [Shopping Cart Simulator](https://github.com/guimotta11/Shopping-Cart-Simulator) — interfaz de carrito de compras en HTML y CSS.
