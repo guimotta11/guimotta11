@@ -40,7 +40,7 @@ As 24 verificações de integração passaram. Depois de sair e entrar novamente
 
 ## Projeto em destaque · Catálogo de cursos no AWS Fargate
 
-Transformei o [projeto-site](https://github.com/guimotta11/projeto-site) em um catálogo de cursos, empacotei a aplicação com Nginx e armazenei as imagens no Amazon ECR.. O Amazon ECS executa o catálogo no AWS Fargate. Um Application Load Balancer verifica a rota `/health` e encaminha o tráfego para tarefas saudáveis.
+Transformei o [projeto-site](https://github.com/guimotta11/projeto-site) em um catálogo de cursos, empacotei a aplicação com Nginx e armazenei as imagens no Amazon ECR. O Amazon ECS executa o catálogo no AWS Fargate. Um Application Load Balancer verifica a rota `/health` e encaminha o tráfego para tarefas saudáveis.
 
 Implantei uma revisão que retornava HTTP 503 em `/health`. Após três falhas de tarefas, o ECS restaurou automaticamente a revisão 1. O rollback levou **16,589 segundos**. As 154 consultas ao catálogo durante o teste retornaram HTTP 200.
 

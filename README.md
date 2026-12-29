@@ -40,7 +40,7 @@ All 24 integration checks passed. After signing out and back in, I still had two
 
 ## Featured project · Course catalog on AWS Fargate
 
-I turned [projeto-site](https://github.com/guimotta11/projeto-site) into a course catalog, packaged it with Nginx and stored the images in Amazon ECR.. Amazon ECS runs the catalog on AWS Fargate. An Application Load Balancer checks `/health` and routes traffic to healthy tasks.
+I turned [projeto-site](https://github.com/guimotta11/projeto-site) into a course catalog, packaged it with Nginx and stored the images in Amazon ECR. Amazon ECS runs the catalog on AWS Fargate. An Application Load Balancer checks `/health` and routes traffic to healthy tasks.
 
 I deployed a revision that returned HTTP 503 on `/health`. After three failed tasks, ECS automatically restored revision 1. The rollback took **16.589 seconds**. All 154 sampled requests to the catalog returned HTTP 200.
 

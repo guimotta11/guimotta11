@@ -40,7 +40,7 @@ Las 24 comprobaciones de integración se completaron con éxito. Al cerrar la se
 
 ## Proyecto destacado · Catálogo de cursos en AWS Fargate
 
-Convertí [projeto-site](https://github.com/guimotta11/projeto-site) en un catálogo de cursos, empaqueté la aplicación con Nginx y almacené las imágenes en Amazon ECR.. Amazon ECS ejecuta el catálogo en AWS Fargate. Un Application Load Balancer comprueba la ruta `/health` y dirige el tráfico a las tareas saludables.
+Convertí [projeto-site](https://github.com/guimotta11/projeto-site) en un catálogo de cursos, empaqueté la aplicación con Nginx y almacené las imágenes en Amazon ECR. Amazon ECS ejecuta el catálogo en AWS Fargate. Un Application Load Balancer comprueba la ruta `/health` y dirige el tráfico a las tareas saludables.
 
 Desplegué una revisión que devolvía HTTP 503 en `/health`. Tras tres fallos de tareas, ECS restauró automáticamente la revisión 1. La reversión duró **16,589 segundos**. Las 154 solicitudes al catálogo durante la prueba devolvieron HTTP 200.
 
