@@ -37,3 +37,11 @@ Transformei o [Shopping Cart Simulator](https://github.com/guimotta11/Shopping-C
 As 24 verificações de integração passaram. Depois de sair e entrar novamente, o carrinho mantinha os dois teclados mecânicos e o total de R$ 1.300,00. O CloudWatch correlacionou as 20 invocações da Lambda com as requisições da API nos testes automatizados e no navegador.
 
 [README do repositório](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/README.pt-BR.md) · [Guia do laboratório](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/aws-lab/README.pt-BR.md) · [Resultados dos testes](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/README.pt-BR.md#resultados-dos-testes-na-aws) · [Evidências do navegador e do CloudWatch](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/aws-lab/evidence/shopping-cart-pr1-validation.json) · [PR #1](https://github.com/guimotta11/Shopping-Cart-Simulator/pull/1)
+
+## Projeto em destaque · Catálogo de cursos no AWS Fargate
+
+Transformei o [projeto-site](https://github.com/guimotta11/projeto-site) em um catálogo de cursos, empacotei a aplicação com Nginx e armazenei as imagens no Amazon ECR.. O Amazon ECS executa o catálogo no AWS Fargate. Um Application Load Balancer verifica a rota `/health` e encaminha o tráfego para tarefas saudáveis.
+
+Implantei uma revisão que retornava HTTP 503 em `/health`. Após três falhas de tarefas, o ECS restaurou automaticamente a revisão 1. O rollback levou **16,589 segundos**. As 154 consultas ao catálogo durante o teste retornaram HTTP 200.
+
+[README do repositório](https://github.com/guimotta11/projeto-site/blob/main/README.pt-BR.md) · [Guia do laboratório](https://github.com/guimotta11/projeto-site/blob/main/aws-lab/README.pt-BR.md) · [Resultados dos testes](https://github.com/guimotta11/projeto-site/blob/main/README.pt-BR.md#validação-na-aws) · [Evidências do rollback](https://github.com/guimotta11/projeto-site/blob/main/aws-lab/evidence/rollback.json) · [PR #1](https://github.com/guimotta11/projeto-site/pull/1)

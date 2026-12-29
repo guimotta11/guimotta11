@@ -37,3 +37,11 @@ I turned the original [Shopping Cart Simulator](https://github.com/guimotta11/Sh
 All 24 integration checks passed. After signing out and back in, I still had two mechanical keyboards in my cart for R$ 1,300.00. CloudWatch matched all 20 Lambda invocations to API requests across the automated and browser tests.
 
 [Repository README](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/README.md) · [Lab guide](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/aws-lab/README.md) · [Test results](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/README.md#aws-test-results) · [Browser and CloudWatch evidence](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/aws-lab/evidence/shopping-cart-pr1-validation.json) · [PR #1](https://github.com/guimotta11/Shopping-Cart-Simulator/pull/1)
+
+## Featured project · Course catalog on AWS Fargate
+
+I turned [projeto-site](https://github.com/guimotta11/projeto-site) into a course catalog, packaged it with Nginx and stored the images in Amazon ECR.. Amazon ECS runs the catalog on AWS Fargate. An Application Load Balancer checks `/health` and routes traffic to healthy tasks.
+
+I deployed a revision that returned HTTP 503 on `/health`. After three failed tasks, ECS automatically restored revision 1. The rollback took **16.589 seconds**. All 154 sampled requests to the catalog returned HTTP 200.
+
+[Repository README](https://github.com/guimotta11/projeto-site/blob/main/README.md) · [Lab guide](https://github.com/guimotta11/projeto-site/blob/main/aws-lab/README.md) · [Test results](https://github.com/guimotta11/projeto-site/blob/main/README.md#aws-validation) · [Rollback evidence](https://github.com/guimotta11/projeto-site/blob/main/aws-lab/evidence/rollback.json) · [PR #1](https://github.com/guimotta11/projeto-site/pull/1)

@@ -37,3 +37,11 @@ Convertí el [Shopping Cart Simulator](https://github.com/guimotta11/Shopping-Ca
 Las 24 comprobaciones de integración se completaron con éxito. Al cerrar la sesión y volver a iniciarla, el carrito conservó los dos teclados mecánicos y el total de R$ 1.300,00. CloudWatch correlacionó las 20 invocaciones de Lambda con las solicitudes de la API en las pruebas automatizadas y en el navegador.
 
 [README del repositorio](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/README.es.md) · [Guía del laboratorio](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/aws-lab/README.es.md) · [Resultados de las pruebas](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/README.es.md#resultados-de-las-pruebas-en-aws) · [Evidencias del navegador y de CloudWatch](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/aws-lab/evidence/shopping-cart-pr1-validation.json) · [PR #1](https://github.com/guimotta11/Shopping-Cart-Simulator/pull/1)
+
+## Proyecto destacado · Catálogo de cursos en AWS Fargate
+
+Convertí [projeto-site](https://github.com/guimotta11/projeto-site) en un catálogo de cursos, empaqueté la aplicación con Nginx y almacené las imágenes en Amazon ECR.. Amazon ECS ejecuta el catálogo en AWS Fargate. Un Application Load Balancer comprueba la ruta `/health` y dirige el tráfico a las tareas saludables.
+
+Desplegué una revisión que devolvía HTTP 503 en `/health`. Tras tres fallos de tareas, ECS restauró automáticamente la revisión 1. La reversión duró **16,589 segundos**. Las 154 solicitudes al catálogo durante la prueba devolvieron HTTP 200.
+
+[README del repositorio](https://github.com/guimotta11/projeto-site/blob/main/README.es.md) · [Guía del laboratorio](https://github.com/guimotta11/projeto-site/blob/main/aws-lab/README.es.md) · [Resultados de las pruebas](https://github.com/guimotta11/projeto-site/blob/main/README.es.md#validación-en-aws) · [Evidencias de la reversión](https://github.com/guimotta11/projeto-site/blob/main/aws-lab/evidence/rollback.json) · [PR #1](https://github.com/guimotta11/projeto-site/pull/1)
