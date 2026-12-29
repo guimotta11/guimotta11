@@ -30,6 +30,10 @@ Las 13 comprobaciones de integración en AWS fueron satisfactorias. En Android 1
 
 [README del repositorio](https://github.com/guimotta11/miniprojeto-mobile/blob/master/README.es.md) · [Guía del laboratorio](https://github.com/guimotta11/miniprojeto-mobile/blob/master/aws-lab/README.es.md) · [Resultados de las pruebas](https://github.com/guimotta11/miniprojeto-mobile/blob/master/README.es.md#validación) · [Prueba en Android](https://github.com/guimotta11/miniprojeto-mobile/blob/master/README.es.md#prueba-de-extremo-a-extremo-en-android) · [PR #1](https://github.com/guimotta11/miniprojeto-mobile/pull/1)
 
-## Otro proyecto
+## Proyecto destacado · Shopping Cart Simulator en AWS
 
-- [Shopping Cart Simulator](https://github.com/guimotta11/Shopping-Cart-Simulator) — interfaz de carrito de compras en HTML y CSS.
+Convertí el [Shopping Cart Simulator](https://github.com/guimotta11/Shopping-Cart-Simulator) en una aplicación serverless. CloudFront sirve el sitio desde un bucket privado de S3. Los usuarios inician sesión con Cognito y API Gateway valida los tokens de acceso. Lambda calcula los precios y guarda el carrito de cada usuario en DynamoDB.
+
+Las 24 comprobaciones de integración se completaron con éxito. Al cerrar la sesión y volver a iniciarla, el carrito conservó los dos teclados mecánicos y el total de R$ 1.300,00. CloudWatch correlacionó las 20 invocaciones de Lambda con las solicitudes de la API en las pruebas automatizadas y en el navegador.
+
+[README del repositorio](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/README.es.md) · [Guía del laboratorio](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/aws-lab/README.es.md) · [Resultados de las pruebas](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/README.es.md#resultados-de-las-pruebas-en-aws) · [Evidencias del navegador y de CloudWatch](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/aws-lab/evidence/shopping-cart-pr1-validation.json) · [PR #1](https://github.com/guimotta11/Shopping-Cart-Simulator/pull/1)

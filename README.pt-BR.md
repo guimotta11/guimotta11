@@ -30,6 +30,10 @@ As 13 verificações de integração na AWS passaram. No Android 15, entrei pelo
 
 [README do repositório](https://github.com/guimotta11/miniprojeto-mobile/blob/master/README.pt-BR.md) · [Guia do laboratório](https://github.com/guimotta11/miniprojeto-mobile/blob/master/aws-lab/README.pt-BR.md) · [Resultados dos testes](https://github.com/guimotta11/miniprojeto-mobile/blob/master/README.pt-BR.md#validação) · [Teste no Android](https://github.com/guimotta11/miniprojeto-mobile/blob/master/README.pt-BR.md#teste-de-ponta-a-ponta-no-android) · [PR #1](https://github.com/guimotta11/miniprojeto-mobile/pull/1)
 
-## Outro projeto
+## Projeto em destaque · Shopping Cart Simulator na AWS
 
-- [Shopping Cart Simulator](https://github.com/guimotta11/Shopping-Cart-Simulator) — interface de carrinho de compras em HTML e CSS.
+Transformei o [Shopping Cart Simulator](https://github.com/guimotta11/Shopping-Cart-Simulator) em uma aplicação serverless. O CloudFront entrega o site a partir de um bucket S3 privado. Os usuários fazem login pelo Cognito e o API Gateway valida os tokens de acesso. A Lambda calcula os preços e salva o carrinho de cada usuário no DynamoDB.
+
+As 24 verificações de integração passaram. Depois de sair e entrar novamente, o carrinho mantinha os dois teclados mecânicos e o total de R$ 1.300,00. O CloudWatch correlacionou as 20 invocações da Lambda com as requisições da API nos testes automatizados e no navegador.
+
+[README do repositório](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/README.pt-BR.md) · [Guia do laboratório](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/aws-lab/README.pt-BR.md) · [Resultados dos testes](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/README.pt-BR.md#resultados-dos-testes-na-aws) · [Evidências do navegador e do CloudWatch](https://github.com/guimotta11/Shopping-Cart-Simulator/blob/main/aws-lab/evidence/shopping-cart-pr1-validation.json) · [PR #1](https://github.com/guimotta11/Shopping-Cart-Simulator/pull/1)
