@@ -22,6 +22,14 @@ O teste na AWS completou 257 iterações de carga e uma requisição preliminar,
 
 [README do repositório](https://github.com/guimotta11/carga-progressiva/blob/main/README.pt-BR.md) · [Guia do laboratório](https://github.com/guimotta11/carga-progressiva/blob/main/aws-lab/README.pt-BR.md) · [Resultados dos testes](https://github.com/guimotta11/carga-progressiva/blob/main/README.pt-BR.md#resultados-dos-testes-na-aws) · [PR #1](https://github.com/guimotta11/carga-progressiva/pull/1)
 
+## Projeto em destaque · Consulta de CEP no Android com AWS
+
+Desenvolvi um aplicativo Android que permite entrar pelo Amazon Cognito e consultar endereços por CEP. O API Gateway encaminha as chamadas autenticadas à AWS Lambda, que consulta o DynamoDB antes de acionar o ViaCEP.
+
+As 13 verificações de integração na AWS passaram. No Android 15, entrei pelo Cognito com PKCE e consultei o CEP `01001-000` duas vezes. A primeira resposta veio do ViaCEP e a segunda do cache do DynamoDB. O CloudWatch confirmou HTTP 200 nas duas consultas.
+
+[README do repositório](https://github.com/guimotta11/miniprojeto-mobile/blob/master/README.pt-BR.md) · [Guia do laboratório](https://github.com/guimotta11/miniprojeto-mobile/blob/master/aws-lab/README.pt-BR.md) · [Resultados dos testes](https://github.com/guimotta11/miniprojeto-mobile/blob/master/README.pt-BR.md#validação) · [Teste no Android](https://github.com/guimotta11/miniprojeto-mobile/blob/master/README.pt-BR.md#teste-de-ponta-a-ponta-no-android) · [PR #1](https://github.com/guimotta11/miniprojeto-mobile/pull/1)
+
 ## Outro projeto
 
 - [Shopping Cart Simulator](https://github.com/guimotta11/Shopping-Cart-Simulator) — interface de carrinho de compras em HTML e CSS.

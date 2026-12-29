@@ -22,6 +22,14 @@ The AWS test completed 257 load iterations and one preflight request with zero H
 
 [Repository README](https://github.com/guimotta11/carga-progressiva/blob/main/README.md) · [Lab guide](https://github.com/guimotta11/carga-progressiva/blob/main/aws-lab/README.md) · [Test results](https://github.com/guimotta11/carga-progressiva/blob/main/README.md#aws-test-results) · [PR #1](https://github.com/guimotta11/carga-progressiva/pull/1)
 
+## Featured project · CEP lookup on Android with AWS
+
+I built an Android app that lets users sign in with Amazon Cognito and look up Brazilian postal codes (CEPs). API Gateway forwards authenticated requests to AWS Lambda, which checks DynamoDB before calling ViaCEP.
+
+All 13 AWS integration checks passed. On Android 15, I signed in with Cognito using PKCE and looked up `01001-000` twice. The first response came from ViaCEP and the second from the DynamoDB cache. CloudWatch confirmed HTTP 200 for both.
+
+[Repository README](https://github.com/guimotta11/miniprojeto-mobile/blob/master/README.md) · [Lab guide](https://github.com/guimotta11/miniprojeto-mobile/blob/master/aws-lab/README.md) · [Test results](https://github.com/guimotta11/miniprojeto-mobile/blob/master/README.md#validation) · [Android test](https://github.com/guimotta11/miniprojeto-mobile/blob/master/README.md#android-end-to-end-test) · [PR #1](https://github.com/guimotta11/miniprojeto-mobile/pull/1)
+
 ## Other project
 
 - [Shopping Cart Simulator](https://github.com/guimotta11/Shopping-Cart-Simulator) — a shopping cart interface built with HTML and CSS.
