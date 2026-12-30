@@ -45,3 +45,11 @@ Convertí [projeto-site](https://github.com/guimotta11/projeto-site) en un catá
 Desplegué una revisión que devolvía HTTP 503 en `/health`. Tras tres fallos de tareas, ECS restauró automáticamente la revisión 1. La reversión duró **16,589 segundos**. Las 154 solicitudes al catálogo durante la prueba devolvieron HTTP 200.
 
 [README del repositorio](https://github.com/guimotta11/projeto-site/blob/main/README.es.md) · [Guía del laboratorio](https://github.com/guimotta11/projeto-site/blob/main/aws-lab/README.es.md) · [Resultados de las pruebas](https://github.com/guimotta11/projeto-site/blob/main/README.es.md#validación-en-aws) · [Evidencias de la reversión](https://github.com/guimotta11/projeto-site/blob/main/aws-lab/evidence/rollback.json) · [PR #1](https://github.com/guimotta11/projeto-site/pull/1)
+
+## Proyecto destacado · Full HTML Showcase en AWS
+
+Convertí [Full-HTML-Showcase](https://github.com/guimotta11/Full-HTML-Showcase) en un sitio estático con un origen privado en S3. CloudFront sirve el HTML por HTTPS y una función de CloudFront asigna cuatro URL cortas a las páginas del proyecto.
+
+Las tres solicitudes repetidas a `/movies` se atendieron desde la caché. Actualicé la página de inicio, invalidé la caché y restauré la versión anterior de S3. Tras una segunda invalidación, `/` y `/index.html` devolvieron el contenido original byte a byte.
+
+[README del repositorio](https://github.com/guimotta11/Full-HTML-Showcase/blob/main/README.es.md) · [Guía del laboratorio](https://github.com/guimotta11/Full-HTML-Showcase/blob/main/aws-lab/README.es.md) · [Resultados de las pruebas](https://github.com/guimotta11/Full-HTML-Showcase/blob/main/README.es.md#resultados-de-las-pruebas-en-aws) · [Evidencias de caché y reversión](https://github.com/guimotta11/Full-HTML-Showcase/blob/main/aws-lab/evidence/showcase.json) · [PR #1](https://github.com/guimotta11/Full-HTML-Showcase/pull/1)

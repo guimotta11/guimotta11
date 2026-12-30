@@ -45,3 +45,11 @@ I turned [projeto-site](https://github.com/guimotta11/projeto-site) into a cours
 I deployed a revision that returned HTTP 503 on `/health`. After three failed tasks, ECS automatically restored revision 1. The rollback took **16.589 seconds**. All 154 sampled requests to the catalog returned HTTP 200.
 
 [Repository README](https://github.com/guimotta11/projeto-site/blob/main/README.md) · [Lab guide](https://github.com/guimotta11/projeto-site/blob/main/aws-lab/README.md) · [Test results](https://github.com/guimotta11/projeto-site/blob/main/README.md#aws-validation) · [Rollback evidence](https://github.com/guimotta11/projeto-site/blob/main/aws-lab/evidence/rollback.json) · [PR #1](https://github.com/guimotta11/projeto-site/pull/1)
+
+## Featured project · Full HTML Showcase on AWS
+
+I turned [Full-HTML-Showcase](https://github.com/guimotta11/Full-HTML-Showcase) into a static site with a private S3 origin. CloudFront serves the HTML over HTTPS, and a CloudFront Function maps four short URLs to the project pages.
+
+All three repeat requests to `/movies` were cache hits. I updated the home page, invalidated the cache and restored the previous S3 version. After a second invalidation, `/` and `/index.html` matched the original page byte for byte.
+
+[Repository README](https://github.com/guimotta11/Full-HTML-Showcase/blob/main/README.md) · [Lab guide](https://github.com/guimotta11/Full-HTML-Showcase/blob/main/aws-lab/README.md) · [Test results](https://github.com/guimotta11/Full-HTML-Showcase/blob/main/README.md#aws-test-results) · [Cache and rollback evidence](https://github.com/guimotta11/Full-HTML-Showcase/blob/main/aws-lab/evidence/showcase.json) · [PR #1](https://github.com/guimotta11/Full-HTML-Showcase/pull/1)

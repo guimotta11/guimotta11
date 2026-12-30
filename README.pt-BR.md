@@ -45,3 +45,11 @@ Transformei o [projeto-site](https://github.com/guimotta11/projeto-site) em um c
 Implantei uma revisão que retornava HTTP 503 em `/health`. Após três falhas de tarefas, o ECS restaurou automaticamente a revisão 1. O rollback levou **16,589 segundos**. As 154 consultas ao catálogo durante o teste retornaram HTTP 200.
 
 [README do repositório](https://github.com/guimotta11/projeto-site/blob/main/README.pt-BR.md) · [Guia do laboratório](https://github.com/guimotta11/projeto-site/blob/main/aws-lab/README.pt-BR.md) · [Resultados dos testes](https://github.com/guimotta11/projeto-site/blob/main/README.pt-BR.md#validação-na-aws) · [Evidências do rollback](https://github.com/guimotta11/projeto-site/blob/main/aws-lab/evidence/rollback.json) · [PR #1](https://github.com/guimotta11/projeto-site/pull/1)
+
+## Projeto em destaque · Full HTML Showcase na AWS
+
+Transformei o [Full-HTML-Showcase](https://github.com/guimotta11/Full-HTML-Showcase) em um site estático com origem privada no S3. O CloudFront entrega o HTML por HTTPS e uma CloudFront Function mapeia quatro URLs curtas para as páginas do projeto.
+
+As três consultas repetidas a `/movies` foram atendidas pelo cache. Atualizei a página inicial, invalidei o cache e restaurei a versão anterior do S3. Após uma segunda invalidação, `/` e `/index.html` retornaram o conteúdo original byte a byte.
+
+[README do repositório](https://github.com/guimotta11/Full-HTML-Showcase/blob/main/README.pt-BR.md) · [Guia do laboratório](https://github.com/guimotta11/Full-HTML-Showcase/blob/main/aws-lab/README.pt-BR.md) · [Resultados dos testes](https://github.com/guimotta11/Full-HTML-Showcase/blob/main/README.pt-BR.md#resultados-dos-testes-na-aws) · [Evidências de cache e rollback](https://github.com/guimotta11/Full-HTML-Showcase/blob/main/aws-lab/evidence/showcase.json) · [PR #1](https://github.com/guimotta11/Full-HTML-Showcase/pull/1)
